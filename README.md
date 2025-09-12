@@ -1,8 +1,8 @@
 # Project 2 – Instaparse (Part 1)
 
-**Submitted by:
-** Angelo Milonas  
-** Z23473813
+**Submitted by:** 
+Angelo Milonas  
+Z23473813
 
 Instaparse is an iOS app that recreates some of the core functionality of Instagram while introducing concepts from BeReal. Users can sign up, log in, and persist sessions with a remote Parse backend hosted on Back4App. They can create posts by selecting an image from their photo library, adding a caption, and uploading it to the server. Posts are displayed in a feed, complete with username, image, caption, and timestamp.  
 
