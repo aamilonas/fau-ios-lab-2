@@ -27,7 +27,7 @@ Additional Features
 ------------------------------------------------------------
 Video Walkthrough
 ------------------------------------------------------------
-<img src="Lab2-Amilonas2018.GIF" width="400" alt="Project 1 Demo">
+<img src="lab2-amilonas2018.GIF" width="400" alt="Project 1 Demo">
 
 ------------------------------------------------------------
 Notes
